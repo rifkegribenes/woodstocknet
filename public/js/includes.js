@@ -2,7 +2,7 @@ async function includeHTML(selector, url) {
   console.log('includes');
   const el = document.querySelector(selector);
   if (!el) return;
-  const res = await fetch(url);
+  const res = await fetch(url, { cache: 'no-cache' });
   el.innerHTML = await res.text();
 }
 

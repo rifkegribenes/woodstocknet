@@ -3,7 +3,7 @@
     "public": "public",
     "headers": [
       {
-        "source": "**/*.@(css|js)",
+        "source": "**/*.@(css|js|json|html)",
         "headers": [
           {
             "key": "Cache-Control",

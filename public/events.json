@@ -1,5 +1,35 @@
 [
     {
+        "title": "FRS Radio Training",
+        "date": "2026-08-03",
+        "startTime": "18:30",
+        "endTime": "19:30",
+        "timezone": "America/Los_Angeles",
+        "imageUrl": "img/banner_radio.jpg",
+        "imagePosition": "center left",
+        "location": "Woodstock Park, SW corner",
+        "address": "SE 47th/Harold",
+        "description": "",
+        "buttonText": "More info",
+        "buttonLink": "mailto:fosterpowellNET@gmail.com",
+        "recap": "<p>Despite the crappy air quality, last night we</p><ul><li>had another successful team radio check-in 🎉</li><li>practiced using FRS/GMRS radios</li><li>got some steps in</li><li>met some new people</li><li>answered the question ‘How many NETs does it take to figure out how to turn off the WX ('Weather scan') feature on the Midland GXT1000’ (answer: at least four for of us, and I didn’t find a definitive answer until after I got home, at least in part due to the fact that I was repeatedly googling ‘Motorola GXT1000’ instead of ‘Midland GXT1000’).</li></ul><p>The good news is that hours after it would have been useful, I did find this great <a href='https://www.youtube.com/watch?v=PCvLCNKIyng'>video tutorial</a> for anybody who has the Midland GXT1000 — this is the model used as demo radios in Basic NET Training, and I many people on our team have this model in our packs. The video walks through all the features, and between about 6:25 - 7:05 the answer is revealed: Long-press Menu to turn on WX Scan, press PTT to turn it off and return to regular voice channels. Lots of other helpful info, definitely worth your 15 minutes if you have this radio.</p><p>We also reviewed and practiced</p><ul><li>How to change channels (varies by radio; on the Midland GXT1000 it’s short-press Menu, up / down arrows to select a channel, then PTT to confirm)</li><li>Which channel to use for Woodstock team communications (Channel 7)</li><li>How to hold the radio (antenna pointing up)</li><li>How to transmit (wait for a break in traffic, press and hold PTT, wait a second to begin speaking to ensure the beginning of your message is heard, release as soon as you’re done speaking)</li><li>How to talk into the radio (across the mic instead of directly into it)</li><li>How to hail Incident Command or another team (‘Hey you, it’s me’)</li><li>How to use a tactical call sign (‘Rover team 2’, ‘Incident Command’ or ‘Net control’)</li><li>How to check in and share your location (Hail Incident Command, identify yourself with your tactical call sign (“Incident Command, this is Rover team 2”), pass your message as concisely as possible, spelling the street name if necessary using the <a href='https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F14HkqXapkObKz7OuY5Yy0ykwIkNgzzpi-ixx_vsefzY0%2Fedit%3Ftab%3Dt.0&usd=2&usg=AOvVaw3Gk86eWVU6ovAf_DORW6PL'>ITU phonetic alphabet</a>)</li><li>We discussed the concept of relaying a message for a team that is out of range of Incident Command, but we didn’t get a chance to practice it because we confirmed that we have pretty consistent coverage from all corners of the neighborhood to Woodstock park (excluding the southern ‘finger’ down by Precision CastParts, which we did not venture into last night)</li><li>Mark explained the concept of sub-channels / squelch codes, the video tutorial briefly covers how to access those; again this is more likely something you’ll be trying to figure out how to turn OFF so you can get back on regular channel 7.</li><li>Some of us practiced removing clips and changing batteries in a desperate attempt to turn of WX Scan mode (pro tip: removing and replacing the battery does not turn it off! but it’s good practice anyway)</li></ul><p>Thanks to everybody who participated, especially to Michael for managing the pre-meeting FRS checkin, to Erin who handled Incident Command during the exercise, and to Mark for leading a great training!.</p>"
+    },
+    {
+        "title": "Building Markings / Urban Search and Rescue",
+        "date": "2026-09-14",
+        "startTime": "18:30",
+        "endTime": "19:30",
+        "timezone": "America/Los_Angeles",
+        "imageUrl": "img/USAR_woodstock.png",
+        "imagePosition": "center left",
+        "location": "Woodstock Park, SW corner",
+        "address": "SE 47th/Harold",
+        "description": "",
+        "buttonText": "More info",
+        "buttonLink": "mailto:fosterpowellNET@gmail.com",
+        "recap": "<p>Last night we learned about building markings during urban search and rescue. Many thanks to John Legler, who stepped in at the last minute to deliver a great presentation, and to Grant Tokiwa, who shared his many years of professional experience in search and rescue, damage assessment, and scene size-up. Thanks also to Annie, Greg, and John for sharing their experience from NET camp.</p>"
+    },
+    {
         "title": "🚽 Disaster Sanitation Workshop",
         "date": "2026-09-30",
         "startTime": "18:30",
@@ -11,7 +41,8 @@
         "address": "7905 SE Holgate Blvd",
         "description": "Join neighbors to learn how to prepare for any disaster that breaks our plumbing! All are welcome. Best practices for alternative bathrooms (twin bucket system and hands-free handwashing) and other disease prevention strategies. Organized by Foster/Powell NET; open to all!",
         "buttonText": "More info",
-        "buttonLink": "mailto:fosterpowellNET@gmail.com"
+        "buttonLink": "mailto:fosterpowellNET@gmail.com",
+        "recap": ""
     },
     {
         "title": "Neighborhood Pod Starter Kit",
@@ -25,7 +56,8 @@
         "address": "6008 SE 49th Ave.",
         "description": "Sorry, this workshop is now full! We will plan another one soon. Please submit the form to let us know you're interested and we'll let you know as soon as we have a date for the next one.",
         "buttonText": "Waiting list",
-        "buttonLink": "https://forms.gle/tp71SjFtnVGAUpqN9"
+        "buttonLink": "https://forms.gle/tp71SjFtnVGAUpqN9",
+        "recap": "<p>30 people joined us at the Woodstock library yesterday to practice the basics of community organizing, in preparation for organizing their own Neighborhood Preparedness Pods. 8 of them were at their very first NET event!</p><p>We talked about the benefits of building strong ties with our neighbors, we practiced some of the skills that will help make that easier, and we all got to meet new people who live near us and share our interest in building a stronger community.</p><img src='img/pods_DFA_120126_BEE.webp' /><p><em>Photo by David F. Ashton for The BEE</em></p><p>If you missed it and can’t wait for the next workshop, and want to start organizing your own pod RIGHT NOW, you can <a href='/pods'>download most of the materials from the workshop here</a>. I’m happy to meet 1/1 with anybody who wants to jump into this wave without waiting for the next one.</p><p>But we’ll also do this again soon, because lots of people told us they couldn’t be there yesterday, but want in on the next one. So watch this space for an announcement, or <a href='https://forms.gle/b4Ajj4Jm2PrfizbF7'>sign up here</a> if you want to be first on the invite list.</p>"
     },
     {
         "title": "Meshcore: Off-grid communications",
@@ -39,7 +71,8 @@
         "address": "RSVP for details",
         "description": "Meshcore is a simple, secure, off-grid mesh communications system. As a neighborhood, we can build our own low-cost, long-range, encrypted messaging network. You can still send messages even when WiFi, Cellular, and Starlink are down.",
         "buttonText": "More info / RSVP",
-        "buttonLink": "mailto: tl.woodstck@friendsofportlandnet.org"
+        "buttonLink": "mailto: tl.woodstck@friendsofportlandnet.org",
+        "recap": "<p>Thanks for coming out and learning about MeshCore last night! Really great to see so many folks excited to engage with this new tech.</p><p>We learned that the FlareSat app is NOT ready for prime time. Trying to get it going caused innumerable errors while trying to get folks' phones connected to their companion devices. The app has a number of major issues, so for now we're going to stick to using the default MeshCore app.</p><p>Please join the Woodstock NET channel in MeshCore and bring your device to the CDE on Saturday. We'll test the tech using that as our digital communications channel.</p><p>Write to us at <a href='mailto:tl.woodstock@friendsofportlandnet.org'>tl.woodstock@friendsofportlandnet.org</a> to request the Woodstock NET MeshCore channel key.</p><p>If you want to get started with MeshCore but weren’t able to make it to the meeting last night, you can <a href='https://docs.google.com/presentation/d/1UepKpr_g0TGL6k_7YLArOcU_ga3uDAK630gPa2QlBh0/edit?usp=sharing'>review the slides here</a>. Need help getting set up? Questions about the app, devices, repeaters, or flashing firmware? Write to us at <a href='mailto:tl.woodstock@friendsofportlandnet.org'>tl.woodstock@friendsofportlandnet.org</a>, or post your question in the signal group."
     },
     {
         "title": "Fall City-wide Deployment Exercise (CDE)",
@@ -47,13 +80,14 @@
         "startTime": "13:00",
         "endTime": "16:00",
         "timezone": "America/Los_Angeles",
-        "imageUrl": "img/CDE_2018_Oct.png",
+        "imageUrl": "img/CDE_WoodstockFall2026_800.jpg",
         "imagePosition": "center center",
         "location": "Woodstock Park, SW corner",
         "address": "SE 47th/Harold",
         "description": "Twice a year, NET teams all over the city role-play a disaster scenario and practice search and rescue, triage, radio communications, and Incident Command Structure. Lots of fun, and a great way to practice the skills you learned in basic training. If you're still waiting for a spot in Basic NET Training, you can participate as a Spontaneous Unaffiliated Volunteer (SUV).",
         "buttonText": "Register",
-        "buttonLink": "https://docs.google.com/forms/d/e/1FAIpQLSfCZuF-TOVWXRYfVpiSGp8mzisz73ksjW-c55-v3jzKDwS_bg/viewform?usp=header"
+        "buttonLink": "https://docs.google.com/forms/d/e/1FAIpQLSfCZuF-TOVWXRYfVpiSGp8mzisz73ksjW-c55-v3jzKDwS_bg/viewform?usp=header",
+        "recap": "<p><strong>48</strong> NETs and neighborhood volunteers from <strong>7</strong> teams and <strong>10</strong> neighborhoods (Woodstock, Sellwood, Creston-Kenilworth, Reed, Mt. Scott-Arleta, Brooklyn, Eastmoreland, Brentwood-Darlington, Lents, and Richmond) sharpened our skills in Search and Rescue, Ten-Second Triage, Incident Command Structure, and cross-team collaboration.</p><ul><li><strong>12</strong> people participated in their very first deployment exercise!</li><li><strong>8</strong> Spontaneous Unaffiliated Volunteers joined us, helping build our capacity and taking the first steps toward becoming trained NETs themselves.</li><li><strong>15</strong> NETs served in Incident Command Structure roles. <strong>5</strong> staffed the ARO station. <strong>3</strong> helped coordinate the exercise, and <strong>25</strong> joined Search and Rescue teams.</li></ul><p>We tried out an expanded Incident Command Structure that included Neighborhood Liaisons, which allowed us to deploy and track 7 Search and Rescue Teams to accommodate the large size of our group.</p><h4>Notes from our staging area hotwash</h4><p><strong>What worked:</strong> Organizing by neighborhood, realistic injects, opportunities for newcomers and experienced NETs to work together</p><p><strong>Requests for next time:</strong> More tables and materials like maps and easels, more instruction on working with injects, more support on how to assign roles and responsibilities</p><p><strong>Lessons to remember:</strong> Bring backup batteries, get more practice with forms, and slow down so we can stay focused on getting the triage and forms right</p><img src='img/CK_Fall2026CDE_600.jpg'/><p><em>Creston-Kenilworth NETs prioritize Search and Rescue assignments</em></p><p>Thanks to everybody who participated!</p><p>Your Exercise Coordinators:<br>Bob Burkholder, Sellwood ATL<br>Audrey Eschright, Mount Scott-Arleta TL<br>Sarah Schneider, Woodstock ATL<p>"
     },
     {
         "title": "🔥 Fire Extinguisher Training",
@@ -61,13 +95,14 @@
         "startTime": "18:30",
         "endTime": "19:30",
         "timezone": "America/Los_Angeles",
-        "imageUrl": "img/firepan_675x450.jpg",
+        "imageUrl": "img/fire_training.jpg",
         "imagePosition": "center center",
         "location": "Woodstock Park, SW corner",
         "address": "SE 47th/Harold",
         "description": "Fire Suppression hands-on practice. Mark will bring the fire pan and water extinguishers. P.A.S.S. - Pull, Aim, Squeeze, Sweep.",
         "buttonText": "More info / RSVP",
-        "buttonLink": "https://calendar.app.google/KLEUyhwSyZwv24SY9"
+        "buttonLink": "https://calendar.app.google/KLEUyhwSyZwv24SY9",
+        "recap": "<p>We put out SO MANY FIRES last night. We practiced working with a partner, never turning our back on a fire, and P.A.S.S: Pull, Aim, Squeeze, Sweep. Several people who had never used an extinguisher before got to do it for the first time. Thanks to Mark and Herb for setting up all the equipment and keeping things safe.</p><img src='img/mark_firepan.jpg'/><p><em>Mark instructed us all on how to look cool even if you’re wearing pants with integrated kneepads (they said it couldn’t be done).</em></p>"
     },
     {
         "title": "⛑️ Advanced Bleeding Control",
@@ -81,6 +116,7 @@
         "address": "RSVP for address",
         "description": "A life-threatening bleeding injury can happen anywhere. Advanced Bleeding Control training helps you become an immediate responder by learning to recognize life-threatening bleeding, and how to act quickly and effectively to control it. Learn the theory behind pressure, wound packing, and tourniquets, and get hands-on practice with all 3 techniques using limb simulators.",
         "buttonText": "More info / RSVP",
-        "buttonLink": "https://calendar.app.google/cdeePoSJextzmDVF7"
+        "buttonLink": "https://calendar.app.google/cdeePoSJextzmDVF7",
+        "recap": ""
     }
 ]
