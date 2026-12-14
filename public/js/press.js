@@ -2,7 +2,7 @@ const PRESS_INITIAL_LIMIT = 3;
 
 async function loadPress() {
     try {
-        const response = await fetch('press.json');
+        const response = await fetch('press.json', { cache: 'no-cache' });
 
         if (!response.ok) {
             throw new Error(`Failed to load press: ${response.status}`);

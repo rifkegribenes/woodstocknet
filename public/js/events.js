@@ -4,7 +4,7 @@ const RECAP_PREVIEW_CHARS = 450;
 
 async function loadEvents() {
     try {
-        const response = await fetch('events.json');
+        const response = await fetch('events.json', { cache: 'no-cache' });
 
         if (!response.ok) {
             throw new Error(`Failed to load events: ${response.status}`);
