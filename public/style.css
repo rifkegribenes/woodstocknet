@@ -365,6 +365,42 @@ h4 {
     border-radius: 6px;
 }
 
+.recap-dialog {
+    margin: auto;
+    width: min(90vw, 640px);
+    max-height: 85vh;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: #fff;
+    overflow-y: auto;
+}
+
+.recap-dialog::backdrop {
+    background: rgba(1, 2, 3, 0.6);
+}
+
+.recap-dialog-inner {
+    padding: 0 1.5rem 1.5rem;
+}
+
+.recap-close {
+    position: sticky;
+    top: 0;
+    display: block;
+    margin: 0 -0.5rem 0 auto;
+    padding: 0.25rem 0.5rem;
+    border: 0;
+    background: transparent;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+body:has(.recap-dialog[open]) {
+    overflow: hidden; /* stop the page scrolling behind the popup */
+}
+
 .banner-small { 
     width: 100%; 
     height: 250px; 

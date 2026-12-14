@@ -196,14 +196,10 @@ function createPastEventCard(event) {
         button.type = 'button';
         button.className = 'card-btn';
         button.textContent = 'Read more';
-        button.setAttribute('aria-expanded', 'false');
+        button.setAttribute('aria-haspopup', 'dialog');
 
         button.addEventListener('click', () => {
-            const wasExpanded = button.getAttribute('aria-expanded') === 'true';
-
-            recapEl.innerHTML = wasExpanded ? previewHtml : fullHtml;
-            button.textContent = wasExpanded ? 'Read more' : 'Show less';
-            button.setAttribute('aria-expanded', String(!wasExpanded));
+            openRecapModal(card.querySelector('h3').textContent, fullHtml);
         });
 
         card.appendChild(button);
@@ -278,6 +274,45 @@ function buildRecap(html, maxChars) {
     });
 
     return { previewHtml: body.innerHTML, fullHtml, truncated: true };
+}
+
+let recapDialog = null;
+
+function getRecapDialog() {
+    if (recapDialog) {
+        return recapDialog;
+    }
+
+    recapDialog = document.createElement('dialog');
+    recapDialog.className = 'recap-dialog';
+    recapDialog.innerHTML = `
+        <div class="recap-dialog-inner">
+            <button type="button" class="recap-close" aria-label="Close">&times;</button>
+            <h3 class="recap-title"></h3>
+            <div class="event-recap"></div>
+        </div>
+    `;
+
+    // Close on the × button or a click on the backdrop (Esc is built in).
+    recapDialog.addEventListener('click', event => {
+        if (event.target === recapDialog || event.target.closest('.recap-close')) {
+            recapDialog.close();
+        }
+    });
+
+    document.body.appendChild(recapDialog);
+    return recapDialog;
+}
+
+
+function openRecapModal(title, html) {
+    const dialog = getRecapDialog();
+
+    dialog.querySelector('.recap-title').textContent = title;
+    dialog.querySelector('.event-recap').innerHTML = html;
+    dialog.scrollTop = 0;
+
+    dialog.showModal();
 }
 
 

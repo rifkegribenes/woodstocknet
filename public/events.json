@@ -1,5 +1,35 @@
 [
     {
+        "title": "Citywide Deployment Exercise (CDE) debrief",
+        "date": "2026-06-01",
+        "startTime": "18:30",
+        "endTime": "19:30",
+        "timezone": "America/Los_Angeles",
+        "imageUrl": "img/SpringCDE2026_SellwoodWoodstock_crop.jpg",
+        "imagePosition": "center center",
+        "location": "Woodstock Park, SW corner",
+        "address": "SE 47th/Harold",
+        "description": "",
+        "buttonText": "More info",
+        "buttonLink": "mailto:fosterpowellNET@gmail.com",
+        "recap": "<p>For those who couldn’t make the CDE last weekend, it was a lot of fun! 33 people (biggest turnout for any one staging area since this exercise started 9 years ago), lots of people tried out new roles, lots of lessons learned. One participant said it was ‘more fun than Dungeons & Dragons’!</p><p>We had a great discussion about how to make the CDE work better; I’ll try to summarize the main take-aways here:</p><ul><li><strong>Too much time wasted walking back and forth to inject addresses.</strong> Maybe find the address on a map just as an exercise in physical map-reading and getting familiar with the neighborhood, but then just walk out of sight/earshot of staging area and discuss what to do from there.</li><li><strong>Search And Rescue (SAR) teams too big.</strong> Ideal size maybe 4-5; could have covered more injects and given more people the opportunity to be team lead and radio lead.</li><li><strong>Each role in Incident Command (IC) needed their own scribe!</strong> Needed one person to do the whiteboard, one person to write stuff down on forms. Erin made a great point that in a real emergency we would probably prioritize sending out more strike teams and not keep so many staff back at IC. But in a training scenario it’s good to get as many people trained as possible in the ICS roles, so when we have 33 people in a training we might as well use as many scribes as we can get.</li><li><strong>Didn’t successfully get the rollup of all the damage reports compiled and turned in to the ARO.</strong></li><li><strong>Need to assign a runner between IC and the ARO.</strong></li><li><strong>We all need a lot more practice on ICS forms.</strong> Some of us had older versions of forms in our packs. We’re planning a training on July 6 just to practice forms. We talked about creating sample filled forms together that we can keep in sheet protectors in our packs as examples.</li><li><strong>We all wanted more radio practice.</strong> We talked about planning more radio drills — talking on the radio, keeping messages concise, neighborhood coverage, an FRS/GMRS net that we all participate in from our houses to see who we can reach and practice relays.</li><li><strong>There were a lot more injects than we had time to cover.</strong> We talked about using a future team meeting to just talk through a batch of the unused scenarios as a tabletop exercise — a lot of people felt like these discussions about how to handle specific scenarios were the most valuable part of the CDE. There is a huge folder of training scenarios in a Google drive from past CDEs and we can discuss them whenever we want.</li></ul><p>Next opportunity to do this will be this Fall some time, watch for registration link in October or November. Another great opportunity to do this kind of practice is Scenario Village, which happens once a year or so at Portland Fire & Rescue, watch Glenn's Volunteer Bulletin for registration info.</p><h4>Other stuff we talked about</h4><p>We want to meet more often! We decided to try a monthly meeting, first Monday of *every* month (instead of alternate months). 6:30pm. Woodstock Park SW corner; we’ll announce an alternate location when weather is miserable or meeting topic works better indoors.</p><p>Several people suggested that a recurring Google calendar event would be useful. I’m working on setting something up that will save the date as a monthly reminder but still allow people to RSVP to individual meetings so we can have different locations and topics as needed; I’ll post the link here as soon as it’s ready.</p><p>Topic ideas for future meetings (please add to this list if I missed anything)</p><ul><li>NET forms (July meeting!)</li><li>Radio practice: general FRS/GMRS</li><li>Radio practice: neighborhood coverage/mapping</li><li>Radio practice: relay</li><li>Meshcore hands-on setup (better done indoors with access to laptops)</li><li>Tabletop CDE scenarios discussion</li><li>Gear show & tell</li><li>2-bucket sanitation system build</li><li>Fire pan practice</li><li>Cribbing practice</li><li>Workgroup to update the Woodstock Ops/Earthquake plan</li><li>Neighborhood outreach event</li><li>Stop the bleed or other first aid training</li></ul><p>Annie suggested coming up with a list of 12 meeting topics and then rotating them through yearly, since we all need refreshers and new people join all the time.</p>"
+    },
+    {
+        "title": "NET Forms",
+        "date": "2026-07-06",
+        "startTime": "18:30",
+        "endTime": "19:30",
+        "timezone": "America/Los_Angeles",
+        "imageUrl": "img/FormsBanner_850x300.png",
+        "imagePosition": "center left",
+        "location": "Woodstock Park, SW corner",
+        "address": "SE 47th/Harold",
+        "description": "",
+        "buttonText": "More info",
+        "buttonLink": "mailto:fosterpowellNET@gmail.com",
+        "recap": "<p>We practiced NET forms last night! Five of the people who were there were at their very first-ever NET meeting, and we are so excited to meet you!</p><p><a href='https://drive.google.com/file/d/1zk5P3KU3G5r3oZkBS0UCjNLGT41rHlnm/view?usp=sharing>Here is a downloadable version of the scenario packet we used</a> in case you want to review at home. We used these scenarios to practice completing a <a href='https://volunteerpdx.net/images/b/b2/Form_1B-2.Individual_Situation_Report_by_Dwelling.pdf'>1B-2 form (Individual situation report by dwelling)</a>, then transferring the info from the 1B-2 to a on a <a href='https://volunteerpdx.net/images/3/35/Form_1C.Team_Situation_Report_with_Totals.pdf'>1-C (Team situation report with totals)</a>, and prioritizing the info from the 1B-2 to fill out a <a href='https://volunteerpdx.net/images/5/5c/Form_3.Assignment_Tracking_Log.pdf'>Form 3 (Assignment Tracking)</a> (we kinda ran out of time and didn’t get to do much with the assignment tracking, but the intention was there….)</p><p>Questions that came up:</p><p>1. Do we count a trapped person with injuries in both columns (both ‘trapped’ and ‘immediate’, for example)? Or do we only count them as ‘trapped’ if we can’t access them at all to do any triage? (eg calling for help inside a structure that we can’t enter)</p><p>(Answer from Glenn Devitt:)</p><p>I think of ‘trapped’ as ‘cannot reach the person, and they cannot exit,’ regardless of medical condition. I suppose the most important thing is what needs to be done for them. If the form checkboxes do not adequately allow a NET to indicate that, just write a note. Sometimes people just refuse to conform to the form. ;-)</p><p>2. If we assess somebody as minor/delayed/immediate BUT they are walking away (for example, one of the scenarios included somebody with a penetrating wound to the abdomen who said she was ‘fine’ and was planning to walk home against our advice) — do we tally them in the ‘immediate’ column even though we aren’t bringing them back to the treatment area / don’t have a way to follow up with them? What about people with minor injuries that don't require any treatment who are not coming back with us to the treatment area? Or do we only include in our tally the people we are able to follow up with and plan to help get medical care?</p><p>(Answer from Glenn Devitt:)</p><p>The forms help the ITL plan for resource deployment. If someone took off, it’s good to note that, but it sounds unlikely that the team will have resources to go chasing someone who already has essentially refused medical care? So if they are not under your care, I would not log them lest they mess up your ability to count & track patients being aided by the team. To exaggerate the point: Woodstockians would not record reds that you hear about in St Johns either, y’know?</p><p>We also noted that it would be useful to include a very brief summary of 10-second triage at the bottom of the 1B-2 form, similar to the structural damage summary. We could all use more practice with 10-second triage. We have a refresher training planned for our January meeting, but if you can’t wait, here are some resources to review now:</p><p><a href='https://www.england.nhs.uk/long-read/ten-second-triage-tool/'>Quick Ten-second Triage cheat sheet</a></p><p><a href='https://vimeo.com/1168708090?fl=pl&fe=vl'>Longer video refresher</a></p><p>The cheat sheet is a good thing to print and carry in your NET pack, and I will work on making something sized to fit quarterback sleeves if people think that would be useful.</p><p>We will do more of this kind of discussion of search and rescue scenarios at our April meeting — that one will be more focused on ‘what do you do in this situation’ instead of on the forms. So if you enjoyed thinking and talking through the scenarios and want more of that, plan to join us April 5.</p>"
+    },
+    {
         "title": "FRS Radio Training",
         "date": "2026-08-03",
         "startTime": "18:30",
@@ -106,7 +136,7 @@
     },
     {
         "title": "⛑️ Advanced Bleeding Control",
-        "date": "2027-01-01",
+        "date": "2027-01-11",
         "startTime": "18:30",
         "endTime": "19:30",
         "timezone": "America/Los_Angeles",
@@ -117,6 +147,21 @@
         "description": "A life-threatening bleeding injury can happen anywhere. Advanced Bleeding Control training helps you become an immediate responder by learning to recognize life-threatening bleeding, and how to act quickly and effectively to control it. Learn the theory behind pressure, wound packing, and tourniquets, and get hands-on practice with all 3 techniques using limb simulators.",
         "buttonText": "More info / RSVP",
         "buttonLink": "https://calendar.app.google/cdeePoSJextzmDVF7",
+        "recap": ""
+    },
+    {
+        "title": "Disasterville! The Board Game",
+        "date": "2027-02-01",
+        "startTime": "18:30",
+        "endTime": "19:30",
+        "timezone": "America/Los_Angeles",
+        "imageUrl": "img/Disasterville1_05202024160224.WEBP",
+        "imagePosition": "bottom center",
+        "location": "Location TBD",
+        "address": "TBD",
+        "description": "Disasterville! is an interactive hands-on tabletop game that sparks team discussions, helps refresh knowledge, and is useful for preparedness education and recruitment. The game was developed and produced by the National CERT Association. Join us for game night!",
+        "buttonText": "More info / RSVP",
+        "buttonLink": "https://calendar.app.google/27TwLq7htuA6TeZR8",
         "recap": ""
     }
 ]
