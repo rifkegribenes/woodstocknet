@@ -1,24 +1,30 @@
 const PRESS_INITIAL_LIMIT = 3;
 
+function sortPressItems(items) {
+    // Newest first.
+    return items
+        .map(item => ({
+            ...item,
+            dateObj: new Date(`${item.date}T12:00:00`)
+        }))
+        .sort((a, b) => b.dateObj - a.dateObj);
+}
+
+
 async function loadPress() {
+    // Only run on pages that have the homepage press section (e.g. not archive.html).
+    if (!document.getElementById('press-cards')) {
+        return;
+    }
+
     try {
-        const response = await fetch('press.json', { cache: 'no-cache' });
+        const response = await fetch('press.json');
 
         if (!response.ok) {
             throw new Error(`Failed to load press: ${response.status}`);
         }
 
-        const items = await response.json();
-
-        // Newest first.
-        const sortedItems = items
-            .map(item => ({
-                ...item,
-                dateObj: new Date(`${item.date}T12:00:00`)
-            }))
-            .sort((a, b) => b.dateObj - a.dateObj);
-
-        renderPress(sortedItems);
+        renderPress(sortPressItems(await response.json()));
 
     } catch (error) {
         console.error('Unable to load press:', error);
@@ -47,20 +53,13 @@ function renderPress(items) {
         .slice(0, PRESS_INITIAL_LIMIT)
         .forEach(item => container.appendChild(createPressCard(item)));
 
-    const remaining = items.slice(PRESS_INITIAL_LIMIT);
+    if (items.length > PRESS_INITIAL_LIMIT && footer) {
+        const link = document.createElement('a');
+        link.className = 'card-btn';
+        link.href = 'archive.html?type=news';
+        link.textContent = 'All Press';
 
-    if (remaining.length > 0 && footer) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'card-btn';
-        button.textContent = 'All Press';
-
-        button.addEventListener('click', () => {
-            remaining.forEach(item => container.appendChild(createPressCard(item)));
-            footer.remove();
-        });
-
-        footer.appendChild(button);
+        footer.appendChild(link);
     }
 }
 

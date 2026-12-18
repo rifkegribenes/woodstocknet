@@ -351,10 +351,15 @@ h4 {
     margin-top: -120px; /* tuck up under the Upcoming Events section (same trick as #about) */
 }
 
-#past-events button.card-btn,
-#press button.card-btn {
+button.recap-btn {
     font: inherit;
     cursor: pointer;
+}
+
+/* Archive page: clear the fixed header */
+.archive {
+    padding-top: calc(2rem + 120px);
+    padding-bottom: 4rem;
 }
 
 .event-recap img {
@@ -601,4 +606,23 @@ footer .card-btn {
     }
 }
 
-/*comment timestamp*/
+/* Archive page, before scrolling: no hero image behind the header, so dark nav text/outlines and no overlay (desktop only; the mobile menu keeps its dark panel) */
+@media (min-width: 769px) {
+    .archive-page header:not(.scrolled) .nav-links {
+        background: transparent;
+    }
+
+    .archive-page header:not(.scrolled) .nav-links a {
+        color: #010203;
+    }
+
+    .archive-page header:not(.scrolled) .nav-links a.join,
+    .archive-page header:not(.scrolled) .nav-links a:hover {
+        border-color: #010203;
+    }
+
+    .archive-page header:not(.scrolled) .nav-links a.join:hover {
+        color: #fff;
+        background-color: #010203;
+    }
+}

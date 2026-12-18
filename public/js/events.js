@@ -2,34 +2,44 @@ const UPCOMING_LIMIT = 3;
 const PAST_INITIAL_LIMIT = 6;
 const RECAP_PREVIEW_CHARS = 450;
 
+function splitEvents(events) {
+    const now = new Date();
+
+    // Combine date + start time into a Date object.
+    const datedEvents = events.map(event => ({
+        ...event,
+        startDate: new Date(`${event.date}T${event.startTime}:00`)
+    }));
+
+    return {
+        // Upcoming: the 3 soonest events that haven't started yet.
+        upcomingEvents: datedEvents
+            .filter(event => event.startDate > now)
+            .sort((a, b) => a.startDate - b.startDate)
+            .slice(0, UPCOMING_LIMIT),
+
+        // Past: everything that has already started, newest first.
+        pastEvents: datedEvents
+            .filter(event => event.startDate <= now)
+            .sort((a, b) => b.startDate - a.startDate)
+    };
+}
+
+
 async function loadEvents() {
+    // Only run on pages that have the homepage events section (e.g. not archive.html).
+    if (!document.getElementById('event-cards')) {
+        return;
+    }
+
     try {
-        const response = await fetch('events.json', { cache: 'no-cache' });
+        const response = await fetch('events.json');
 
         if (!response.ok) {
             throw new Error(`Failed to load events: ${response.status}`);
         }
 
-        const events = await response.json();
-
-        const now = new Date();
-
-        // Combine date + start time into a Date object.
-        const datedEvents = events.map(event => ({
-            ...event,
-            startDate: new Date(`${event.date}T${event.startTime}:00`)
-        }));
-
-        // Upcoming: the 3 soonest events that haven't started yet.
-        const upcomingEvents = datedEvents
-            .filter(event => event.startDate > now)
-            .sort((a, b) => a.startDate - b.startDate)
-            .slice(0, UPCOMING_LIMIT);
-
-        // Past: everything that has already started, newest first.
-        const pastEvents = datedEvents
-            .filter(event => event.startDate <= now)
-            .sort((a, b) => b.startDate - a.startDate);
+        const { upcomingEvents, pastEvents } = splitEvents(await response.json());
 
         renderEvents(upcomingEvents);
         renderPastEvents(pastEvents);
@@ -137,20 +147,13 @@ function renderPastEvents(events) {
         .slice(0, PAST_INITIAL_LIMIT)
         .forEach(event => container.appendChild(createPastEventCard(event)));
 
-    const remaining = events.slice(PAST_INITIAL_LIMIT);
+    if (events.length > PAST_INITIAL_LIMIT && footer) {
+        const link = document.createElement('a');
+        link.className = 'card-btn';
+        link.href = 'archive.html?type=events';
+        link.textContent = 'See All Events';
 
-    if (remaining.length > 0 && footer) {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'card-btn';
-        button.textContent = 'All Past Events';
-
-        button.addEventListener('click', () => {
-            remaining.forEach(event => container.appendChild(createPastEventCard(event)));
-            footer.remove();
-        });
-
-        footer.appendChild(button);
+        footer.appendChild(link);
     }
 }
 
@@ -194,7 +197,7 @@ function createPastEventCard(event) {
     if (truncated) {
         const button = document.createElement('button');
         button.type = 'button';
-        button.className = 'card-btn';
+        button.className = 'card-btn recap-btn';
         button.textContent = 'Read more';
         button.setAttribute('aria-haspopup', 'dialog');
 
